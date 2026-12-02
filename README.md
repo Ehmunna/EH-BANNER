@@ -10,8 +10,15 @@ apt install git
 ```
 termux-setup-storage
 ```
-
+```
+cp /storage/shared/Download/banner.sh ~/
+```
 
 ```
 bash ~/banner.sh --install
+```
+
+## uninstall command 
+```
+bash banner.sh --uninstall
 ```
